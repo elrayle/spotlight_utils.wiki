@@ -1,5 +1,16 @@
 ## Scripts for Creating Custom Calculated Fields
 
+To use these scripts...
+
+* Copy scripts/data_studio.rb to the scripts directory in your Spotlight app
+* Run rails console: bundle exec rails c
+* Load the script: load 'scripts/data_studio.rb'
+* Get code to use in datastudio:
+   * DataStudio.exhibits_field
+   * DataStudio.curation_pages_field
+
+See more info about each script below.
+
 ### Grouping all pages for each Exhibit
 
 Create a calculated field such that there is a named value that collapses all pages under the parent exhibit page.
