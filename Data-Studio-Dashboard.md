@@ -4,7 +4,7 @@
 
 Create a calculated field such that there is a named value that collapses all pages under the parent exhibit page.
 
-To setup the field in datastudio:
+To setup the field in [datastudio](https://datastudio.google.com/):
 * click any widget that uses data
 * select DATA tab on right
 * click ADD A FIELD
@@ -28,22 +28,25 @@ NOTE: `Unpublished` is a catch all for all pages that are either unpublished exh
 
 Create a calculated field such that there is a named value that collapses the admin pages based on their path.
 
-| | |
-| - | - |
+
+|     |     |
+| --- | --- |
 | ![warning_24](https://cloud.githubusercontent.com/assets/6855473/13064699/3f12e116-d423-11e5-8fce-34d5f360ad41.png) | I tried to capture all admin pages and editing pages.  It is possible that some were missed. |
 
-| | |
-| - | - |
+
+|     |     |
+| --- | --- |
 | ![warning_24](https://cloud.githubusercontent.com/assets/6855473/13064699/3f12e116-d423-11e5-8fce-34d5f360ad41.png) | I tried not to be too broad in the capture to avoid including some exhibit public pages.  For example, if there are public pages with names similar to the admin pages, the regex is might gather those too. (e.g. '.*dashboard.*' will correctly match `/dashboard` which is the exhibit's dashboard and will incorrectly match `my_exhibit/about/creating_dashboards` which is an About page named Creating Dashboards.  I tried to make the regex tight enough to minimize the likelihood that this will happen. |
 
-To setup the field in datastudio:
+
+To setup the field in [datastudio](https://datastudio.google.com/):
 * click any widget that uses data
 * select DATA tab on right
 * click ADD A FIELD
 * set Field Name to **Admin Pages**
 * set Formula to the results `DataStudio.admin_pages_field`
 
-Example:  (Use the script as the example may not be updated when the script is updated.)
+Example:  (_Use the script as the example may not be updated when the script is updated._)
 
 ```
 CASE
