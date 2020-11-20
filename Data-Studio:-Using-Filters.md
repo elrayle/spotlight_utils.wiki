@@ -13,6 +13,6 @@ In datastudio:
 
 By default, all widgets inherit the page filter.  You can turn this off for individual widgets.
 
-_NOTE: Published Exhibits filter is a custom filter.  See [Data Studio: Add Filters - Filter to Include only Published Exhibit Pages](https://github.com/elrayle/spotlight_utils/wiki/Data-Studio%3A-Add-Filters#filter-to-include-only-published-exhibit-pages) for how to set up this filter._ 
+![info_24](https://cloud.githubusercontent.com/assets/6855473/13064436/c4b6f706-d420-11e5-99d6-b8a3768a19c9.png) _Published Exhibits filter is a custom filter.  See [Data Studio: Add Filters - Filter to Include only Published Exhibit Pages](https://github.com/elrayle/spotlight_utils/wiki/Data-Studio%3A-Add-Filters#filter-to-include-only-published-exhibit-pages) for how to set up this filter._ 
 
-_NOTE: Exclude Admin Pages filter is a custom filter.  See [Data Studio: Add Filters - Filter to Exclude Admin Pages](https://github.com/elrayle/spotlight_utils/wiki/Data-Studio%3A-Add-Filters#filter-to-exclude-admin-pages) for how to set up this filter._ 
+![info_24](https://cloud.githubusercontent.com/assets/6855473/13064436/c4b6f706-d420-11e5-99d6-b8a3768a19c9.png) _Exclude Admin Pages filter is a custom filter.  See [Data Studio: Add Filters - Filter to Exclude Admin Pages](https://github.com/elrayle/spotlight_utils/wiki/Data-Studio%3A-Add-Filters#filter-to-exclude-admin-pages) for how to set up this filter._ 
