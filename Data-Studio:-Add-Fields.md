@@ -13,7 +13,7 @@ See more info about each script below.
 
 ### Grouping all pages for each Exhibit
 
-![warning_24](https://cloud.githubusercontent.com/assets/6855473/13064699/3f12e116-d423-11e5-8fce-34d5f360ad41.png) You will need to re-run this script and update the filter whenever a new exhibit is published.
+![warning_24](https://cloud.githubusercontent.com/assets/6855473/13064699/3f12e116-d423-11e5-8fce-34d5f360ad41.png) **_You will need to re-run this script and update the filter whenever a new exhibit is published._**
 
 Create a calculated field such that there is a named value that collapses all pages under the parent exhibit page.
 
@@ -41,10 +41,10 @@ END
 Create a calculated field such that there is a named value that collapses the admin pages based on their path.
 
 
-![warning_24](https://cloud.githubusercontent.com/assets/6855473/13064699/3f12e116-d423-11e5-8fce-34d5f360ad41.png) I tried to capture all admin pages and editing pages.  It is possible that some were missed.
+![warning_24](https://cloud.githubusercontent.com/assets/6855473/13064699/3f12e116-d423-11e5-8fce-34d5f360ad41.png) _**I tried to capture all admin pages and editing pages.  It is possible that some were missed.**_
 
 
-![warning_24](https://cloud.githubusercontent.com/assets/6855473/13064699/3f12e116-d423-11e5-8fce-34d5f360ad41.png) I tried not to be too broad in the capture to avoid including some exhibit public pages.  For example, if there are public pages with names similar to the admin pages, the regex might gather those too. (e.g. '.*dashboard.*' will correctly match `/dashboard` which is the exhibit's dashboard and will incorrectly match `my_exhibit/about/creating_dashboards` which is an About page named Creating Dashboards.  I tried to make the regex tight enough to minimize the likelihood that this will happen. 
+![warning_24](https://cloud.githubusercontent.com/assets/6855473/13064699/3f12e116-d423-11e5-8fce-34d5f360ad41.png) **_I tried not to be too broad in the capture to avoid including some exhibit public pages.  For example, if there are public pages with names similar to the admin pages, the regex might gather those too. (e.g. '.*dashboard.*' will correctly match `/dashboard` which is the exhibit's dashboard and will incorrectly match `my_exhibit/about/creating_dashboards` which is an About page named Creating Dashboards.  I tried to make the regex tight enough to minimize the likelihood that this will happen._** 
 
 
 To setup the field in [datastudio](https://datastudio.google.com/):
@@ -78,3 +78,5 @@ WHEN (REGEXP_MATCH(Page, '.*about#add-new')) THEN "About Curation (new)"
 ELSE "Public Pages"
 END
 ```
+
+![info_24](https://cloud.githubusercontent.com/assets/6855473/13064436/c4b6f706-d420-11e5-99d6-b8a3768a19c9.png) `Public Pages` is a catch all for all pages didn't match one of the admin page groups.
