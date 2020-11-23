@@ -4,7 +4,7 @@ To use these scripts...
 
 * Copy `scripts/data_studio.rb` to the `scripts` directory in your Spotlight app
 * Run rails console: `bundle exec rails c`
-* Load the script: `load 'scripts/data_studio.rb'`
+* Load the script: `load 'scripts/data_studio.rb'` ([code](https://github.com/elrayle/spotlight_utils/blob/master/scripts/data_studio.rb))
 * Get code to use in datastudio:
    * `DataStudio.exhibits_field`
    * `DataStudio.admin_pages_field`
@@ -22,7 +22,7 @@ To setup the field in [datastudio](https://datastudio.google.com/):
 * select DATA tab on right
 * click ADD A FIELD
 * set Field Name to **Exhibits**
-* set Formula to the results of `DataStudio.exhibits_field`
+* set Formula to the results of `DataStudio.exhibits_field` ([code](https://github.com/elrayle/spotlight_utils/blob/master/scripts/data_studio.rb))
 
 Example:
 
@@ -52,7 +52,7 @@ To setup the field in [datastudio](https://datastudio.google.com/):
 * select DATA tab on right
 * click ADD A FIELD
 * set Field Name to **Admin Pages**
-* set Formula to the results `DataStudio.admin_pages_field`
+* set Formula to the results `DataStudio.admin_pages_field` ([code](https://github.com/elrayle/spotlight_utils/blob/master/scripts/data_studio.rb))
 
 Example:  (_Use the script as the example may not be updated when the script is updated._)
 
