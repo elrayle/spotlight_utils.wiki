@@ -7,7 +7,7 @@ In datastudio:
 * Set filter to...
 
 ```
-    Exclude    Published Exhibits    Equal    Unpublished
+    Exclude   Exhibits    Equal to (=)    Unpublished
 ```
 
 ![info_24](https://cloud.githubusercontent.com/assets/6855473/13064436/c4b6f706-d420-11e5-99d6-b8a3768a19c9.png) _You can generate the list of pages to ignore using script:_
