@@ -26,7 +26,7 @@ In datastudio:
     Exclude    Admin Pages    In    Dashboard,Edit,Edit Tab,Edit Item,Users,Admin Users,Custom Fields,Custom Search Fields,Item Curation,New Item Curation,New Exhibit Curation,Tag Curation,Browse Curation,Feature Curation,Feature Curation (new),About Curation,About Curation (new)
 ```
 
-![info_24](https://cloud.githubusercontent.com/assets/6855473/13064436/c4b6f706-d420-11e5-99d6-b8a3768a19c9.png) _You can generate the list of pages to ignore using script:_
+![info_24](https://cloud.githubusercontent.com/assets/6855473/13064436/c4b6f706-d420-11e5-99d6-b8a3768a19c9.png) _You can generate the list of pages to ignore using script:_ ([code](https://github.com/elrayle/spotlight_utils/blob/master/scripts/data_studio.rb))
 
 ```
 DataStudio.exclude_admin_pages_filter
